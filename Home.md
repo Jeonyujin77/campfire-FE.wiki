@@ -1,1 +1,1 @@
-Welcome to the campfire-FE wiki!
+⛺Welcome to the campfire-FE wiki!
